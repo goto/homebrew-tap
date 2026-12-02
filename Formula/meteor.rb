@@ -5,23 +5,23 @@
 class Meteor < Formula
   desc "Metadata collection tool."
   homepage "https://github.com/goto/meteor"
-  version "0.12.1"
+  version "0.12.2"
   license "Apache 2.0"
 
   depends_on "git"
 
   on_macos do
     on_intel do
-      url "https://github.com/goto/meteor/releases/download/v0.12.1/meteor_Darwin_x86_64.tar.gz"
-      sha256 "833aae8d10bf6c12bff99fb683208860b0da177a366132616f42411d256a82f0"
+      url "https://github.com/goto/meteor/releases/download/v0.12.2/meteor_Darwin_x86_64.tar.gz"
+      sha256 "63df83a15e4536b8cf46fe4bfdde1430d0aa4080bf97d1fdc841c7bd46698f0d"
 
       def install
         bin.install "meteor"
       end
     end
     on_arm do
-      url "https://github.com/goto/meteor/releases/download/v0.12.1/meteor_Darwin_arm64.tar.gz"
-      sha256 "e6429b2dd92d35e37667a97954d319fecbe0f84b369ce98afd93a1e114970e37"
+      url "https://github.com/goto/meteor/releases/download/v0.12.2/meteor_Darwin_arm64.tar.gz"
+      sha256 "93b28cdd5dbd9505b18876ae3912dbdf75df9c1244405174ec92ab7c4a1e76e9"
 
       def install
         bin.install "meteor"
@@ -32,8 +32,8 @@ class Meteor < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/goto/meteor/releases/download/v0.12.1/meteor_Linux_x86_64.tar.gz"
-        sha256 "bcdc5160bb8cca07d3a756889747e0ea36ad6b9fc47057d3671639c93cfd8b63"
+        url "https://github.com/goto/meteor/releases/download/v0.12.2/meteor_Linux_x86_64.tar.gz"
+        sha256 "1c0416a463aa5be68fa0c19a4a3f60120b0947e57f6aaae77bd316585a9e7d28"
 
         def install
           bin.install "meteor"
@@ -42,8 +42,8 @@ class Meteor < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/goto/meteor/releases/download/v0.12.1/meteor_Linux_arm64.tar.gz"
-        sha256 "706a317362a8fb2cf3e6122f9685dce19fa724acae7be4a9f2c51188ef1edd37"
+        url "https://github.com/goto/meteor/releases/download/v0.12.2/meteor_Linux_arm64.tar.gz"
+        sha256 "cd3ca386896ac06a3c1ee6f0b8c741d982896044d8308ce96658027f80d45f62"
 
         def install
           bin.install "meteor"
