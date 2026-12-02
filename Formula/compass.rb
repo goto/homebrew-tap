@@ -5,23 +5,23 @@
 class Compass < Formula
   desc "Metadata Discovery and Lineage Service"
   homepage "https://github.com/goto/compass"
-  version "0.10.6"
+  version "0.10.7"
   license "Apache 2.0"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/goto/compass/releases/download/v0.10.6/compass_Darwin_x86_64.tar.gz"
-      sha256 "5ca6c585d877d546f104dfa9c46f84435c0094e6b9709fa83a648da011f946c5"
+      url "https://github.com/goto/compass/releases/download/v0.10.7/compass_Darwin_x86_64.tar.gz"
+      sha256 "2f1965270a71caa5650b8a27424550b5461317ae5d9afbec69cec745527ca163"
 
       def install
         bin.install "compass"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/goto/compass/releases/download/v0.10.6/compass_Darwin_arm64.tar.gz"
-      sha256 "92a1b541524bd8d36570aa7e829d4f5ae3b9fe7b42a4e52692385f8d20c09e26"
+      url "https://github.com/goto/compass/releases/download/v0.10.7/compass_Darwin_arm64.tar.gz"
+      sha256 "bc07ecbdaead71a0700eafe8fe039729ae9cb68dc639531073b006a936917ca0"
 
       def install
         bin.install "compass"
@@ -31,16 +31,16 @@ class Compass < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/goto/compass/releases/download/v0.10.6/compass_Linux_x86_64.tar.gz"
-      sha256 "b8715e5ca61039178ddb530f5674a8981bad06a1dd43548eda00a6ac90896a03"
+      url "https://github.com/goto/compass/releases/download/v0.10.7/compass_Linux_x86_64.tar.gz"
+      sha256 "d2b0f919f76039ef0c6d8c66139ea5682b7a1d2daeeb9ded053c9d5351d7cc47"
 
       def install
         bin.install "compass"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/goto/compass/releases/download/v0.10.6/compass_Linux_arm64.tar.gz"
-      sha256 "ca31fbbb91370df27f05abaadf7a22d1db453f3c96dbbc93b775d02a4c18ca9f"
+      url "https://github.com/goto/compass/releases/download/v0.10.7/compass_Linux_arm64.tar.gz"
+      sha256 "33a5c8fdc00026594f00b41f62d47a21c40636a61a21f44ac4491b884f96daa3"
 
       def install
         bin.install "compass"
