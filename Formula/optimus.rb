@@ -5,23 +5,23 @@
 class Optimus < Formula
   desc "Optimus helps your organization to build & manage data pipelines with ease."
   homepage "https://goto.github.io/optimus"
-  version "0.31.0"
+  version "0.31.1"
   license "Apache 2.0"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/goto/optimus/releases/download/v0.31.0/optimus_0.31.0_macos_arm64.tar.gz"
-      sha256 "5e7a42d629ae5e31fde71bd0d5ad8f118dc9985911349ccb1cfe448afb675dad"
+      url "https://github.com/goto/optimus/releases/download/v0.31.1/optimus_0.31.1_macos_arm64.tar.gz"
+      sha256 "e491380c118571620e974968abfaa9758a6b9d45f5b91ebc9e37feab3d9268ff"
 
       def install
         bin.install "optimus"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/goto/optimus/releases/download/v0.31.0/optimus_0.31.0_macos_x86_64.tar.gz"
-      sha256 "c9caed8fb4e64f94837d4472bef2005580591605d8aa40b35c106136d1f5dd4b"
+      url "https://github.com/goto/optimus/releases/download/v0.31.1/optimus_0.31.1_macos_x86_64.tar.gz"
+      sha256 "853f8febeced8db05bea4175f00b08654b46707a9be22de64d71640a6f1cce13"
 
       def install
         bin.install "optimus"
@@ -31,16 +31,16 @@ class Optimus < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/goto/optimus/releases/download/v0.31.0/optimus_0.31.0_linux_arm64.tar.gz"
-      sha256 "377ed28ed5b1c8b7220f7622c673a0dec9588d81d9e00def430660c0622decff"
+      url "https://github.com/goto/optimus/releases/download/v0.31.1/optimus_0.31.1_linux_arm64.tar.gz"
+      sha256 "902e5495ecfb89e1bd8382942a462dd013ee2aa875bf2f8ad6f7f36da41b6214"
 
       def install
         bin.install "optimus"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/goto/optimus/releases/download/v0.31.0/optimus_0.31.0_linux_x86_64.tar.gz"
-      sha256 "995275deaf2d402111c020fab069d5d3dae7d39df516eb550a2c384cd6c641d7"
+      url "https://github.com/goto/optimus/releases/download/v0.31.1/optimus_0.31.1_linux_x86_64.tar.gz"
+      sha256 "c9352b9c05ce8dd15c1876011c5f549cbc15bc531f1fae046ff8e60551a84a71"
 
       def install
         bin.install "optimus"
